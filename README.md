@@ -20,11 +20,15 @@
   I enjoy discussing UI design ideas, development workflows, and modern web technologies.
   Always open to learning new concepts and sharing knowledge with other developers.
 
--📍 Visakhapatnam, Andhra Pradesh, India
- 🎓 B.Tech in Information Technology — Vignan’s Institute of Information Technology
- 📩 Reach me at: eshwarchandrapanipalli@gmail.com
-  LinkedIn: www.linkedin.com/in/panipalli-eshwar-chandra
-  GitHub: github.com/eshwar02072005
+* 📍 Visakhapatnam, Andhra Pradesh, India
+
+* 🎓 B.Tech in Information Technology — Vignan’s Institute of Information Technology
+ 
+- 📩 Reach me at: eshwarchandrapanipalli@gmail.com
+ 
+   LinkedIn: www.linkedin.com/in/panipalli-eshwar-chandra
+  
+   GitHub: github.com/eshwar02072005
 
 - 👨‍💻 Pronouns: He/Him
   Passionate about continuous learning and improving development skills through practical experience.
